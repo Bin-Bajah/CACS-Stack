@@ -1,0 +1,40 @@
+{
+  "dataset": "IEEE-CIS",
+  "tuning_round": 0,
+  "tuning_seed": 11,
+  "selection_metric": "Part B AUPRC",
+  "drop_cols": [
+    "dist2",
+    "D7",
+    "id_07",
+    "id_08",
+    "id_21",
+    "id_22",
+    "id_23",
+    "id_24",
+    "id_25",
+    "id_26",
+    "id_27"
+  ],
+  "selected_parameters": {
+    "lightgbm": {
+      "n_estimators": 400,
+      "num_leaves": 63,
+      "learning_rate": 0.1
+    },
+    "random_forest": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "logistic_regression": {
+      "C": 10,
+      "solver": "lbfgs",
+      "max_iter": 2000
+    },
+    "isolation_forest": {
+      "n_estimators": 200,
+      "max_samples": 256
+    }
+  }
+}

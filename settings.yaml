@@ -1,0 +1,24 @@
+random_seeds: [11, 22, 33]
+cost_alert: 5.0
+cost_values: [1.0, 2.5, 5.0, 10.0, 20.0]
+n_neighbors: 50
+pca_components: 16
+max_legitimate_reference: 20000
+ulb:
+  time_column: Time
+  amount_column: Amount
+  target_column: Class
+  train_hours: 24
+  gap_hours: 0
+  test_hours: 4
+  step_hours: 4
+  rounds: 6
+ieee_cis:
+  time_column: TransactionDT
+  amount_column: TransactionAmt
+  target_column: isFraud
+  train_days: 56
+  gap_days: 7
+  test_days: 28
+  step_days: 28
+  rounds: 4

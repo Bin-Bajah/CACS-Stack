@@ -1,0 +1,3 @@
+task,median_ms,repetitions,threads
+V0_prediction_single_transaction,151.5800499910256,10,1
+V0_prediction_batch_1000,689.9263999948744,10,1

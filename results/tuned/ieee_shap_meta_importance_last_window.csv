@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+p_lightgbm,0.7255030648885231
+p_random_forest,0.653386010001828
+log_amount,0.4560201073238016
+c_lightgbm,0.3245433358643604
+p_logistic_regression,0.29450850884954277
+c_random_forest,0.22427743887805535
+prob_std,0.16759949991246065
+c_isolation_forest,0.16401764979739175
+p_isolation_forest,0.14941246342396225
+c_logistic_regression,0.1212780125460847

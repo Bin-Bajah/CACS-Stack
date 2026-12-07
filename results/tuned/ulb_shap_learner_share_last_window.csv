@@ -1,0 +1,6 @@
+learner,share
+lightgbm,0.34290440774148623
+random_forest,0.12396360746463767
+logistic_regression,0.19217578137492144
+isolation_forest,0.11171783014661266
+prob_std + log_amount,0.2292383732723421

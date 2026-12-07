@@ -1,0 +1,19 @@
+﻿project: CACS-Stack
+title: Competence-Aware Cost-Sensitive Stacking for Credit Card Fraud Detection under Time-Ordered Evaluation
+python: 3.12.10   # methodology advised 3.11; 3.12 was used
+seeds: [11, 22, 33]            # IEEE-CIS: seed 11 only
+cost: {primary_Ca: 5.0, sensitivity_Ca: [1, 2.5, 5, 10, 20]}
+partitions: {A: 0.60, B: 0.20, C1: 0.15, C2: 0.05}
+ulb_windows: {train_hours: 24, gap_hours: 0, test_hours: 4, step_hours: 4, rounds: 6}
+ieee_windows: {train_days: 56, gap_days: 7, test_days: 28, step_days: 28, rounds: 4}
+competence: {neighbours: 50, max_legitimate_reference: 20000, fraud_weight_cap: 100}
+meta_learner: {num_leaves: 15, max_depth: 4, n_estimators: 300, learning_rate: 0.05, min_child_samples: 50, reg_lambda: 1.0}
+tuned_parameters: {ulb: results/ulb_tuned_parameters.json, ieee: results/ieee_tuned_parameters.json}
+bootstrap: {resamples: 1000, seed: 0}
+timing: {repetitions: 10, cpu_threads: 1, machine: Dell Latitude 7300, ram_gb: 7.9}
+known_deviations:
+  - LightGBM base learner uses is_unbalance=True (not in the approved grid); unstable on ULB
+  - BT-Stack replication: SVM fitted on a subsample, hard-label stacking, seed 11 only
+  - IEEE-CIS: one seed; V4, V5, V6, BT-Stack and SHAP-per-round not run
+  - Ca sensitivity changes the alert rule only; models were not retrained
+  - ULB training time measured by a separate refit

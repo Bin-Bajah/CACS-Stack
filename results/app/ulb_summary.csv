@@ -1,0 +1,2 @@
+dataset,raw_rows,exact_duplicates_removed,rows_after_cleaning,frauds,fraud_rate_pct,missing_cells,time_span_days
+ULB,284807,1081,283726,473,0.1667101358352777,0,1.9999074074074075

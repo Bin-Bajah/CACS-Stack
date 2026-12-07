@@ -1,0 +1,20 @@
+metric,comparison,n_rounds,mean_diff,p,holm_p
+auprc,CS_Stack vs V0,6,0.08457723609155803,0.03125,0.28125
+auprc,LightGBM_Alone_Cost_Rule vs V0,6,-0.46741227246471945,0.03125,0.28125
+auprc,LightGBM_Alone_F1 vs V0,6,-0.38973211961926263,0.03125,0.28125
+auprc,S_Stack vs V0,6,0.08446738470795279,0.03125,0.28125
+auprc,V1_No_Competence vs V0,6,-0.03294652541138356,0.15625,0.78125
+auprc,V3_No_Cost_Weights vs V0,6,0.0017100252674902932,1.0,1.0
+auprc,V4_No_Calibration vs V0,6,-0.005688155225257415,1.0,1.0
+auprc,V5_No_Isolation_Forest vs V0,6,-0.0015652223887632766,0.5625,1.0
+auprc,V6_Refit_Base_Models vs V0,6,-0.006037176562837532,0.84375,1.0
+savings,CS_Stack vs V0,6,-0.011336926812596385,0.4375,1.0
+savings,LightGBM_Alone_Cost_Rule vs V0,6,-0.07047288560559428,0.15625,1.0
+savings,LightGBM_Alone_F1 vs V0,6,-0.12265427141115777,0.09375,0.9375
+savings,S_Stack vs V0,6,-0.06773623957757244,0.3125,1.0
+savings,V1_No_Competence vs V0,6,-0.029229620787515898,0.4375,1.0
+savings,V2_F1_Threshold vs V0,6,-0.0822704298845391,0.15625,1.0
+savings,V3_No_Cost_Weights vs V0,6,-0.050473133695085465,0.3125,1.0
+savings,V4_No_Calibration vs V0,6,0.01043640858297007,0.4375,1.0
+savings,V5_No_Isolation_Forest vs V0,6,-0.051888608482109945,0.15625,1.0
+savings,V6_Refit_Base_Models vs V0,6,-0.08166992795918247,0.4375,1.0

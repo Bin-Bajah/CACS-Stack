@@ -1,0 +1,12 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+models/
+results/tuned/predictions/
+results/tuned/predictions_ieee/
+sample*.csv
+*.joblib
+*.npz
+catboost_info/
